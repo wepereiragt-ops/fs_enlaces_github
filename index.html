@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista de Enlaces GitHub</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+    <style>
+        :root {
+            --primary-color: #2d3748;
+            --secondary-color: #4a5568;
+            --accent-color: #3182ce;
+            --card-bg: #ffffff;
+            --body-bg: #f7fafc;
+        }
+        
+        body {
+            background: var(--body-bg);
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            min-height: 100vh;
+        }
+        
+        .hero-section {
+            background: linear-gradient(135deg, #1a202c 0%, #2d3748 100%);
+            padding: 3rem 0;
+            margin-bottom: 2rem;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+        
+        .hero-title {
+            color: #fff;
+            font-weight: 700;
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+        
+        .hero-subtitle {
+            color: #a0aec0;
+            font-size: 1.1rem;
+        }
+        
+        .section-title {
+            color: var(--primary-color);
+            font-weight: 600;
+            font-size: 1.5rem;
+            margin-bottom: 1.5rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 3px solid var(--accent-color);
+            display: inline-block;
+        }
+        
+        .card {
+            border: none;
+            border-radius: 12px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+            transition: all 0.3s ease;
+            height: 100%;
+            overflow: hidden;
+        }
+        
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+        }
+        
+        .card-header {
+            background: linear-gradient(135deg, var(--accent-color) 0%, #2b6cb0 100%);
+            color: white;
+            padding: 1rem;
+            border: none;
+            font-weight: 600;
+        }
+        
+        .card-body {
+            padding: 1.25rem;
+        }
+        
+        .project-link {
+            display: flex;
+            align-items: center;
+            padding: 0.75rem 1rem;
+            margin: 0.5rem 0;
+            background: #edf2f7;
+            border-radius: 8px;
+            text-decoration: none;
+            color: var(--secondary-color);
+            transition: all 0.2s ease;
+            font-size: 0.9rem;
+        }
+        
+        .project-link:hover {
+            background: var(--accent-color);
+            color: white;
+            transform: translateX(5px);
+        }
+        
+        .project-link i {
+            margin-right: 0.75rem;
+            font-size: 1.1rem;
+        }
+        
+        .project-link .link-text {
+            flex: 1;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            white-space: nowrap;
+        }
+        
+        .month-badge {
+            background: var(--accent-color);
+            color: white;
+            padding: 0.25rem 0.75rem;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 500;
+        }
+        
+        .febrero { background: #ed8936; }
+        .marzo { background: #48bb78; }
+        .abril { background: #4299e1; }
+        
+        .stats-card {
+            background: white;
+            border-radius: 12px;
+            padding: 1.5rem;
+            text-align: center;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+        }
+        
+        .stats-number {
+            font-size: 2rem;
+            font-weight: 700;
+            color: var(--accent-color);
+        }
+        
+        .stats-label {
+            color: var(--secondary-color);
+            font-size: 0.9rem;
+        }
+        
+        footer {
+            background: var(--primary-color);
+            color: #a0aec0;
+            padding: 2rem 0;
+            margin-top: 3rem;
+        }
+    </style>
+</head>
+<body>
+    <!-- Hero Section -->
+    <header class="hero-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-8">
+                    <h1 class="hero-title">
+                        <i class="bi bi-github me-3"></i>Lista de Enlaces GitHub
+                    </h1>
+                    <p class="hero-subtitle">Colección de proyectos realizados durante el curso</p>
+                </div>
+                <div class="col-lg-4">
+                    <div class="row text-center">
+                        <div class="col-4">
+                            <div class="stats-card">
+                                <div class="stats-number">3</div>
+                                <div class="stats-label">Meses</div>
+                            </div>
+                        </div>
+                        <div class="col-4">
+                            <div class="stats-card">
+                                <div class="stats-number">4</div>
+                                <div class="stats-label">Feb</div>
+                            </div>
+                        </div>
+                        <div class="col-4">
+                            <div class="stats-card">
+                                <div class="stats-number">21</div>
+                                <div class="stats-label">Proyectos</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="container pb-5">
+        <!-- Proyectos Febrero -->
+        <section class="mb-5">
+            <h2 class="section-title">
+                <i class="bi bi-calendar-month me-2"></i>Proyectos Febrero
+                <span class="month-badge febrero ms-2">4 proyectos</span>
+            </h2>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4">
+                    <div class="card">
+                        <div class="card-header">
+                            <i class="bi bi-code-slash me-2"></i>Febrero
+                        </div>
+                        <div class="card-body">
+                            <a href="https://github.com/wepereiragt-ops/24-febrero-html-ejemplo" target="_blank" class="project-link">
+                                <i class="bi bi-box-arrow-up-right"></i>
+                                <span class="link-text">24-febrero-html-ejemplo</span>
+                            </a>
+                            <a href="https://github.com/wepereiragt-ops/25-febrero-html-ejemplo" target="_blank" class="project-link">
+                                <i class="bi bi-box-arrow-up-right"></i>
+                                <span class="link-text">25-febrero-html-ejemplo</span>
+                            </a>
+                            <a href="https://github.com/wepereiragt-ops/26-febrero-m1ra1am02" target="_blank" class="project-link">
+                                <i class="bi bi-box-arrow-up-right"></i>
+                                <span class="link-text">26-febrero-m1ra1am02</span>
+                            </a>
+                            <a href="https://github.com/wepereiragt-ops/27-febrero-m1ra1am01" target="_blank" class="project-link">
+                                <i class="bi bi-box-arrow-up-right"></i>
+                                <span class="link-text">27-febrero-m1ra1am01</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Proyectos Marzo -->
+        <section class="mb-5">
+            <h2 class="section-title">
+                <i class="bi bi-calendar-month me-2"></i>Proyectos Marzo
+                <span class="month-badge marzo ms-2">17 proyectos</span>
+            </h2>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4">
+                    <div class="card">
+                        <div class="card-header">
+                            <i class="bi bi-code-slash me-2"></i>Marzo - Semana 1
+                        </div>
+                        <div class="card-body">
+                            <a href="https://github.com/wepereiragt-ops/02-marzo-html-ejemplo" target="_blank" class="project-link">
+                                <i class="bi bi-box-arrow-up-right"></i>
+                                <span class="link-text">02-marzo-html-ejemplo</span>
+                            </a>
+                            <a href="https://github.com/wepereiragt-ops/03-marzo-html-ejemplo" target="_blank" class="project-link">
+                                <i class="bi bi-box-arrow-up-right"></i>
+                                <span class="link-text">03-marzo-html-ejemplo</span>
+                            </a>
+                            <a href="https://github.com/wepereiragt-ops/05-marzo-m1ra1ahd02" target="_blank" class="project-link">
+                                <i class="bi bi-box-arrow-up-right"></i>
+                                <span class="link-text">05-marzo-m1ra1ahd02</span>
+                            </a>
+                            <a href="https://github.com/wepereiragt-ops/06-marzo-aat1_william_pereira" target="_blank" class="project-link">
+                                <i class="bi bi-box-arrow-up-right"></i>
+                                <span class="link-text">06-marzo-aat1_william_pereira</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="card">
+                        <div class="card-header">
+                            <i class="bi bi-palette me-2"></i>Marzo - CSS
+                        </div>
+                        <div class="card-body">
+                            <a href="https://github.com/wepereiragt-ops/10-mar-css-ejemplo" target="_blank" class="project-link">
+                                <i class="bi bi-box-arrow-up-right"></i>
+                                <span class="link-text">10-mar-css-ejemplo</span>
+                            </a>
+                            <a href="https://github.com/wepereiragt-ops/11-mar-css-ejemplo" target="_blank" class="project-link">
+                                <i class="bi bi-box-arrow-up-right"></i>
+                                <span class="link-text">11-mar-css-ejemplo</span>
+                            </a>
+                            <a href="https://github.com/wepereiragt-ops/16-marzo-css-ejemplo" target="_blank" class="project-link">
+                                <i class="bi bi-box-arrow-up-right"></i>
+                                <span class="link-text">16-marzo-css-ejemplo</span>
+                            </a>
+                            <a href="https://github.com/wepereiragt-ops/16-marzo-introduccion-a-css" target="_blank" class="project-link">
+                                <i class="bi bi-box-arrow-up-right"></i>
+                                <span class="link-text">16-marzo-introduccion-a-css</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="card">
+                        <div class="card-header">
+                            <i class="bi bi-grid me-2"></i>Marzo - Bootstrap
+                        </div>
+                        <div class="card-body">
+                            <a href="https://github.com/wepereiragt-ops/18-marzo-framework-ejemplo" target="_blank" class="project-link">
+                                <i class="bi bi-box-arrow-up-right"></i>
+                                <span class="link-text">18-marzo-framework-ejemplo</span>
+                            </a>
+                            <a href="https://github.com/wepereiragt-ops/18-marzo-m1ra2-ahd01" target="_blank" class="project-link">
+                                <i class="bi bi-box-arrow-up-right"></i>
+                                <span class="link-text">18-marzo-m1ra2-ahd01</span>
+                            </a>
+                            <a href="https://github.com/wepereiragt-ops/19-marzo-media-queries" target="_blank" class="project-link">
+                                <i class="bi bi-box-arrow-up-right"></i>
+                                <span class="link-text">19-marzo-media-queries</span>
+                            </a>
+                            <a href="https://github.com/wepereiragt-ops/20-marzo-bootstrap" target="_blank" class="project-link">
+                                <i class="bi bi-box-arrow-up-right"></i>
+                                <span class="link-text">20-marzo-bootstrap</span>
+                            </a>
+                            <a href="https://github.com/wepereiragt-ops/23-marzo-grid-bootstrap" target="_blank" class="project-link">
+                                <i class="bi bi-box-arrow-up-right"></i>
+                                <span class="link-text">23-marzo-grid-bootstrap</span>
+                            </a>
+                            <a href="https://github.com/wepereiragt-ops/24-marzo-bootstrap" target="_blank" class="project-link">
+                                <i class="bi bi-box-arrow-up-right"></i>
+                                <span class="link-text">24-marzo-bootstrap</span>
+                            </a>
+                            <a href="https://github.com/wepereiragt-ops/25-marzo-bootstrap" target="_blank" class="project-link">
+                                <i class="bi bi-box-arrow-up-right"></i>
+                                <span class="link-text">25-marzo-bootstrap</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="card">
+                        <div class="card-header">
+                            <i class="bi bi-journal-code me-2"></i>Marzo - Actividades
+                        </div>
+                        <div class="card-body">
+                            <a href="https://github.com/wepereiragt-ops/26--marzo-m1ra2aat" target="_blank" class="project-link">
+                                <i class="bi bi-box-arrow-up-right"></i>
+                                <span class="link-text">26-marzo-m1ra2aat</span>
+                            </a>
+                            <a href="https://github.com/wepereiragt-ops/27-marzo-m1ra2-adhd02" target="_blank" class="project-link">
+                                <i class="bi bi-box-arrow-up-right"></i>
+                                <span class="link-text">27-marzo-m1ra2-adhd02</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Proyectos Abril -->
+        <section class="mb-5">
+            <h2 class="section-title">
+                <i class="bi bi-calendar-month me-2"></i>Proyectos Abril
+                <span class="month-badge abril ms-2">8 proyectos</span>
+            </h2>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4">
+                    <div class="card">
+                        <div class="card-header">
+                            <i class="bi bi-javascript me-2"></i>Abril - JavaScript
+                        </div>
+                        <div class="card-body">
+                            <a href="https://github.com/wepereiragt-ops/06-abril-js" target="_blank" class="project-link">
+                                <i class="bi bi-box-arrow-up-right"></i>
+                                <span class="link-text">06-abril-js</span>
+                            </a>
+                            <a href="https://github.com/wepereiragt-ops/07-abril-calculadora-basica" target="_blank" class="project-link">
+                                <i class="bi bi-box-arrow-up-right"></i>
+                                <span class="link-text">07-abril-calculadora-basica</span>
+                            </a>
+                            <a href="https://github.com/wepereiragt-ops/13-Abril-js" target="_blank" class="project-link">
+                                <i class="bi bi-box-arrow-up-right"></i>
+                                <span class="link-text">13-Abril-js</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="card">
+                        <div class="card-header">
+                            <i class="bi bi-jquery me-2"></i>Abril - jQuery
+                        </div>
+                        <div class="card-body">
+                            <a href="https://github.com/wepereiragt-ops/16-abril-jquery" target="_blank" class="project-link">
+                                <i class="bi bi-box-arrow-up-right"></i>
+                                <span class="link-text">16-abril-jquery</span>
+                            </a>
+                            <a href="https://github.com/wepereiragt-ops/16-abril-M1RA3" target="_blank" class="project-link">
+                                <i class="bi bi-box-arrow-up-right"></i>
+                                <span class="link-text">16-abril-M1RA3</span>
+                            </a>
+                            <a href="https://github.com/wepereiragt-ops/17-abril-jquery" target="_blank" class="project-link">
+                                <i class="bi bi-box-arrow-up-right"></i>
+                                <span class="link-text">17-abril-jquery</span>
+                            </a>
+                            <a href="https://github.com/wepereiragt-ops/17-abril-jQuery_act1" target="_blank" class="project-link">
+                                <i class="bi bi-box-arrow-up-right"></i>
+                                <span class="link-text">17-abril-jQuery_act1</span>
+                            </a>
+                            <a href="https://github.com/wepereiragt-ops/21-abril-M1Ra3A1" target="_blank" class="project-link">
+                                <i class="bi bi-box-arrow-up-right"></i>
+                                <span class="link-text">21-abril-M1Ra3A1</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container text-center">
+            <p class="mb-0">
+                <i class="bi bi-github me-2"></i>William Pereira - Curso Full Stack
+            </p>
+            <small>Abril 2026</small>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+        https://github.com/wepereiragt-ops/24-abril-m1ra3_aat_william_pereira
+            </main>
+</body>
+</html>
